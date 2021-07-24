@@ -1,4 +1,4 @@
-If the URL contains any of the following links, it will not be changed.
+If a URL contains any of the following substrings, it will not be changed.
 
 **archive.org snapshots**
 
