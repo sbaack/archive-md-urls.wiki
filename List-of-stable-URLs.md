@@ -20,6 +20,10 @@ Hugo:
 - {{< ref
 - {{< relref
 
+Zola:
+
+- ](@/
+
 **Persistent identifiers**
 
 This is a list of resolution prefixes used by [ORCID](https://orcid.org/), see the list [here](https://pub.orcid.org/v2.0/identifiers)
